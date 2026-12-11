@@ -42,8 +42,8 @@ Machine-Learning-Journey/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/adityaENGINEER/Machine-Learning-Journey.git
-   cd Machine-Learning-Journey
+   git clone https://github.com/adityaENGINEER/Machine-learning-Journey.git
+   cd Machine-learning-Journey
    ```
 
 2. **Create a virtual environment & install dependencies**
