@@ -18,11 +18,23 @@ This repository is organized step by step so every concept, code example, and pr
 
 ---
 
+## Supervised Learning Projects
+
+| Project | Description | Folder |
+|---------|-------------|--------|
+| **Titanic Survival Prediction** | EDA, missing-value imputation, feature encoding, and classification on Titanic passenger data | [titanic_survival_prediction](projects/titanic_survival_prediction/titanic_survival_analysis.ipynb) |
+| **Heart Disease Prediction** | Clinical data EDA, feature correlation, and classification using `heart_disease_data.csv` | [heart_disease_prediction](projects/heart_disease_prediction/heart_disease_prediction.ipynb) |
+
+---
+
 ## Repository Structure
 
 ```text
 Machine-learning-Journey/
 ├── notebooks/               # Step-by-step Jupyter notebooks (EDA & Supervised Learning)
+├── projects/                # Hands-on Supervised Learning projects
+│   ├── titanic_survival_prediction/
+│   └── heart_disease_prediction/
 ├── datasets/                # CSV datasets used across notebooks
 ├── scripts/                 # Standalone Python analysis scripts
 │   └── numpy_threat_analysis.py
