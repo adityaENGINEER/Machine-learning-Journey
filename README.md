@@ -1,6 +1,6 @@
 # Machine Learning Journey
 
-A complete, structured, hands-on repository documenting my **Machine Learning Journey** — from **Python/NumPy/Pandas Foundations and Exploratory Data Analysis (EDA)** through **Supervised Learning, Ensemble Methods, Hyperparameter Tuning, Unsupervised Learning (Clustering & PCA), and Model Deployment with Streamlit**.
+A complete, structured, hands-on repository documenting my **Machine Learning Journey** — from **Python/NumPy/Pandas Foundations and Exploratory Data Analysis (EDA)** through **Supervised Learning, Ensemble Methods, Hyperparameter Tuning, Unsupervised Learning (Clustering & PCA), and Model Deployment with Streamlit**. 
 
 Every concept, notebook, dataset, and end-to-end project is organized step by step so it is easy to navigate, run, and revisit.
 
